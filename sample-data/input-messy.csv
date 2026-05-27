@@ -1,0 +1,16 @@
+ID,会社名,担当者名,メールアドレス,電話番号
+1,株式会社サンプル,田中 太郎,tanaka@example.com,03-1234-5678
+2,(株)テスト商事,鈴木 花子,suzuki@test.com,03-2345-6789
+3,㈱マーケット,高橋 一郎, takahashi@market.com  ,０３－３４５６－７８９０
+4, 株式会社サンプル ,田中 太郎  ,tanaka@example.com,03-1234-5678
+5,(有)エンジニアリング,佐藤 健,sato@eng.com,03-4567-8901
+6,,,,
+7,㈲システム,山田 美咲,yamada@system.co.jp ,03-5678-9012
+8,株式会社デザイン,中村 翔,nakamura@design.co.jp,０９０－１１２２－３３４４
+9,(株)テスト商事 ,鈴木 花子,suzuki@test.com,03-2345-6789
+10,有限会社プロモ,小林 美月,kobayashi@promo.jp,03-6789-0123
+11,,,,
+12,株式会社グローバル,松本 健一,matsumoto@global.com, 03-7890-1234
+13,㈱イノベーション,渡辺 さくら,watanabe@innovation.jp,080-2233-4455
+14,(有)コンサルティング,木村 拓海,kimura@consulting.com,０３－８９０１－２３４５
+15,株式会社マーケティング, 高橋 一郎  ,takahashi@market.com,03-3456-7890
