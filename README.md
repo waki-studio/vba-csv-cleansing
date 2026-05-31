@@ -24,6 +24,14 @@ VBAは Mac版での互換性が課題になりがちですが、本マクロは�
 
 ---
 
+## 📄 操作マニュアル付き
+
+スクリーンショット入りのPDFマニュアル付きで納品しています。
+- **PDF版**: [operation-manual.pdf](operation-manual.pdf)
+- **編集可能なWord版**: [operation-manual.docx](operation-manual.docx)
+
+---
+
 ## 概要
 
 顧客リスト・名簿などのデータを、**ボタン1つで自動的にクレンジング** する Excel マクロです。重複削除・表記揺れ統一・全角半角変換などをまとめて実行します。
